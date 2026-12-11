@@ -10,7 +10,8 @@ chapter: null
 meta_description: "GENAI-RONのエッセイ一覧。生成AIとの対話、検索、動画、現実への再接続をめぐる短い論考と読み物を公開します。"
 canonical: null
 created_at: null
-updated_at: null
+updated_at: "2026-12-12 08:33 JST"
+最終更新日時: "2026-12-12 08:33 JST"
 manuscript_created_at: null
 manuscript_updated_at: null
 web_migrated_at: null
@@ -30,6 +31,16 @@ Essays
 # エッセイ
 
 生成AIとの対話が、世界への入口、創造、行動、現実への戻り方をどう変えるのかを考える読み物です。
+
+エッセイ
+
+## [なぜ、平方根に驚いたのか――アルポゲとClaudeのリーマン予想を読む](alpoge/)
+
+Claudeが提案した鎖の長さは、なぜ平方根だったのか。アルポゲの発表文とLeanのコードを行き来するうちに、私はその手前で立ち止まった。そもそも、段数はこちらで選んでよかったのか。
+
+[読む](alpoge/)
+
+[トップへ戻る](../index.html)
 
 エッセイ
 
@@ -54,3 +65,7 @@ Essays
 [読む](ai-only-generation/)
 
 [トップへ戻る](../index.html)
+
+<!-- 更新履歴
+- 2026-12-12 08:33 JST：アルポゲへの一覧導線を公開HTMLと同期。
+-->

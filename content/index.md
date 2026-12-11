@@ -10,7 +10,8 @@ chapter: null
 meta_description: "生成AIを、使い方ではなく、記憶・文脈・行為・理解・社会化の問題として読むための研究アーカイブ。シリーズ、論考、研究ノート、エッセイを一覧できます。"
 canonical: null
 created_at: null
-updated_at: null
+updated_at: "2026-12-12 08:33 JST"
+最終更新日時: "2026-12-12 08:33 JST"
 manuscript_created_at: null
 manuscript_updated_at: null
 web_migrated_at: null
@@ -185,6 +186,12 @@ Essays
 
 ## エッセイ
 
+### [なぜ、平方根に驚いたのか――アルポゲとClaudeのリーマン予想を読む](essay/alpoge/)
+
+Claudeが提案した鎖の長さは、なぜ平方根だったのか。アルポゲの発表文とLeanのコードを行き来するうちに、私はその手前で立ち止まった。そもそも、段数はこちらで選んでよかったのか。
+
+Essay / 2026 / Mathematics, AI, Lean
+
 ### [自分で作らない創作の時代に、主体はどこに残るのか](essay/ai-era-authorship/)
 
 秋山竜次、オリエンタルラジオ、くっきー！の芸を入口に、自分で全部を作らない創作に残る主体性・作家性、そしてAI時代に人間に残された仕事を考える。
@@ -198,3 +205,7 @@ Essay / 2026 / Authorship, Creativity, AI
 Essay / 2026 / AI, Generation, Interface
 
 GENAI-RON｜Research Archive of Generative AI
+
+<!-- 更新履歴
+- 2026-12-12 08:33 JST：アルポゲへのトップ導線を公開HTMLと同期。
+-->
