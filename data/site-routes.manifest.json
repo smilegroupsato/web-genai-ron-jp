@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "source_root": "site",
-  "route_count": 105,
+  "route_count": 106,
   "routes": [
     {
       "route": "/article/bibliography.html",
@@ -103,6 +103,12 @@
       "route": "/article/chapter-16.html",
       "source_html_path": "site/article/chapter-16.html",
       "page_type": "article-chapter",
+      "preserve_route": true
+    },
+    {
+      "route": "/article/human-ai-world/",
+      "source_html_path": "site/article/human-ai-world/index.html",
+      "page_type": "article-alias",
       "preserve_route": true
     },
     {

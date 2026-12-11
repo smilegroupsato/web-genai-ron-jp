@@ -8,7 +8,7 @@ Status: Draft
 
 Created: 2026-07-03 13:11 JST
 
-Last Updated: 2026-07-09 15:31 JST
+Last Updated: 2026-12-11 18:49 JST
 
 Repository: web-genai-ron-jp
 
@@ -63,6 +63,12 @@ CHANGELOG.md には、次のものを原則として記録しない。
 ---
 
 # Changes
+
+## 2026-12-11 18:49 JST
+
+- Added: 「人間・AI・世界」を公開対象へ追加。要約1869字、全5章とプロローグ・エピローグ、65注、目次と注記の往復リンクを収録。通読で確定した「人間には身体がある」を反映。
+- Changed: 新記事だけで有効なMarkdown脚注描画を追加。脚注URLのモバイル折返しを整備し、公開QAをPlaywright 1.55対応のUbuntu 24.04へ固定。既存論考のHTMLが変わらないことを検証。
+
 
 ---
 

@@ -425,7 +425,15 @@ def build_one(path: Path, preview_root: Path, cli_theme_id: str | None) -> Path:
         theme_id = default_theme_id
 
     public_body = filter_public_body(meta, body)
-    body_html = render_markdown_body(public_body)
+    if meta.get("markdown_renderer") == "python-markdown":
+        import markdown as markdown_library
+
+        body_html = markdown_library.markdown(
+            public_body, extensions=["footnotes", "tables", "fenced_code"],
+            extension_configs={"footnotes": {"BACKLINK_TEXT": "本文へ戻る"}},
+        )
+    else:
+        body_html = render_markdown_body(public_body)
     page = build_article(meta, public_body, body_html, theme_id)
     out_path = output_path_for(meta, preview_root)
     out_path.parent.mkdir(parents=True, exist_ok=True)

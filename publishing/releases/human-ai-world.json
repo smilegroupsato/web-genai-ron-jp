@@ -1,0 +1,17 @@
+{
+  "receipt_version": "0.1",
+  "id": "human-ai-world",
+  "source": "content/article/human-ai-world/index.md",
+  "source_sha256": "626a08d5e71650f4f4f852b7afb32fb070893a87522371454cb7fd994bca8fb2",
+  "route": "/article/human-ai-world/",
+  "target": "site/article/human-ai-world/index.html",
+  "index_source": "content/article/index.md",
+  "index_source_sha256": "a23ddf4139f3dbb855713da1b125190dd549ef947fd9d6eb781ecf38147aa884",
+  "index_html": "site/article/index.html",
+  "index_sha256": "f11bc9a537de25f17b37977d74941c30e6a125db4d5a4d5ef02a0b458d1ef09b",
+  "registry": "data/new-document-routes.json",
+  "registry_sha256": "719afed89824fc76bb4f3841789958bdbddb208282c0a836561c4423ecd190e7",
+  "candidate": "_new_document_candidate/article/human-ai-world/index.html",
+  "candidate_sha256": "0c769f542022b23a520d6df12efa796f39ebefa24afc783c9849c81e7731123f",
+  "test_only": false
+}

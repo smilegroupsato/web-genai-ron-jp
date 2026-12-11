@@ -245,6 +245,15 @@ html[data-theme-id="editorial-article"][data-appearance="archive"] {
   --theme-accent: #705943;
 }
 
+/* Scholarly notes retain long source URLs without widening the reading column. */
+html[data-theme-id="editorial-article"] .footnote {
+  overflow-wrap: anywhere;
+}
+
+html[data-theme-id="editorial-article"] .footnote > ol {
+  padding-inline-start: 1.6em;
+}
+
 @media (max-width: 760px) {
   html[data-theme-id="editorial-article"] .editorial-article-header .series-header-inner {
     min-height: 0;

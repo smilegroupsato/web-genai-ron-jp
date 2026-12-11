@@ -29,6 +29,13 @@
       "route": "/notes/ai-hack-surfaces/",
       "index_source": "content/notes/index.md",
       "index_html": "site/notes/index.html"
+    },
+    {
+      "id": "human-ai-world",
+      "source": "content/article/human-ai-world/index.md",
+      "route": "/article/human-ai-world/",
+      "index_source": "content/article/index.md",
+      "index_html": "site/article/index.html"
     }
   ]
 }
