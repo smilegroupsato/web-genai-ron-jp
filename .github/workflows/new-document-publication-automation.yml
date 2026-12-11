@@ -24,7 +24,7 @@ on:
 jobs:
   validate-pr:
     if: github.event_name == 'pull_request'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
     steps:
@@ -53,7 +53,7 @@ jobs:
 
   prepare:
     if: github.event_name == 'push' && startsWith(github.ref_name, 'publication-prepare/')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: read
     steps:
@@ -192,7 +192,7 @@ jobs:
 
   promote:
     if: github.event_name == 'push' && startsWith(github.ref_name, 'publication-promote/')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
     steps:
@@ -358,3 +358,4 @@ jobs:
 # 更新履歴
 # - 2026-08-28 18:28 JST：promotion時に参照publishing assetをsiteへbyte-identical同期し、明示パスだけをstageするよう更新。
 # - 2026-08-28 17:12 JST：request commitを起点とするprepare / SHA固定promotion / final PR validationを追加。
+
