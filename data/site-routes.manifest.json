@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "source_root": "site",
-  "route_count": 106,
+  "route_count": 107,
   "routes": [
     {
       "route": "/article/bibliography.html",
@@ -342,6 +342,12 @@
     {
       "route": "/essay/ai-only-generation/",
       "source_html_path": "site/essay/ai-only-generation/index.html",
+      "page_type": "essay",
+      "preserve_route": true
+    },
+    {
+      "route": "/essay/alpoge/",
+      "source_html_path": "site/essay/alpoge/index.html",
       "page_type": "essay",
       "preserve_route": true
     },

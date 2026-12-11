@@ -1,7 +1,7 @@
 {
   "manifest_version": 1,
   "source_root": "site",
-  "page_count": 106,
+  "page_count": 107,
   "pages": [
     {
       "route": "/article/bibliography.html",
@@ -3960,6 +3960,97 @@
       "salvage_status": "needs_parity_check"
     },
     {
+      "route": "/essay/alpoge/",
+      "source_html_path": "site/essay/alpoge/index.html",
+      "page_type": "essay",
+      "title": "なぜ、平方根に驚いたのか――アルポゲとClaudeのリーマン予想を読む｜GENAI-RON",
+      "meta_description": "Claudeが提案した鎖の長さは、なぜ平方根だったのか。アルポゲの発表文とLeanのコードを行き来するうちに、私はその手前で立ち止まった。そもそも、段数はこちらで選んでよかったのか。",
+      "canonical_present": true,
+      "canonical_value": "https://genai-ron.jp/essay/alpoge/",
+      "body_class": "essay-page essay-alpoge",
+      "loaded_css": [
+        "/assets/style.v5-6.css",
+        "/assets/theme.css"
+      ],
+      "loaded_js": [
+        "/assets/theme.js"
+      ],
+      "content_source_status": "html_only",
+      "corresponding_content_path": null,
+      "metadata_locations": {
+        "created_at": [
+          "html_comment"
+        ],
+        "updated_at": [
+          "html_comment"
+        ],
+        "manuscript_created_at": [
+          "absent"
+        ],
+        "manuscript_updated_at": [
+          "absent"
+        ],
+        "web_migrated_at": [
+          "absent"
+        ]
+      },
+      "metadata_values": {
+        "created_at": "2026-12-12 08:20 JST",
+        "updated_at": "2026-12-12 08:33 JST",
+        "manuscript_created_at": null,
+        "manuscript_updated_at": null,
+        "web_migrated_at": null
+      },
+      "created_at_known": true,
+      "updated_at_known": true,
+      "manuscript_created_at_known": false,
+      "manuscript_updated_at_known": false,
+      "web_migrated_at_known": false,
+      "assets": [
+        "/assets/favicon.svg"
+      ],
+      "internal_links": [
+        "/index.html",
+        "/article/index.html",
+        "/essay/index.html",
+        "/notes/index.html",
+        "/series/genai-shikumi/",
+        "/essay/alpoge/#n-opening",
+        "/essay/alpoge/#n-scope",
+        "/essay/alpoge/#n-stepanov",
+        "/essay/alpoge/#n-lift",
+        "/essay/alpoge/#n-period",
+        "/essay/alpoge/#n-timeline",
+        "/essay/alpoge/#n-allowance",
+        "/essay/alpoge/#n-balance",
+        "/essay/alpoge/#n-decades",
+        "/essay/alpoge/#n-cost",
+        "/essay/alpoge/#n-lean",
+        "/essay/alpoge/#n-budget",
+        "/essay/alpoge/#n-twisted",
+        "/essay/alpoge/#n-thurston",
+        "/essay/alpoge/#n-understand",
+        "/essay/alpoge/#r-opening",
+        "/essay/alpoge/#r-scope",
+        "/essay/alpoge/#r-stepanov",
+        "/essay/alpoge/#r-lift",
+        "/essay/alpoge/#r-period",
+        "/essay/alpoge/#r-timeline",
+        "/essay/alpoge/#r-allowance",
+        "/essay/alpoge/#r-balance",
+        "/essay/alpoge/#r-decades",
+        "/essay/alpoge/#r-cost",
+        "/essay/alpoge/#r-lean",
+        "/essay/alpoge/#r-budget",
+        "/essay/alpoge/#r-twisted",
+        "/essay/alpoge/#r-thurston",
+        "/essay/alpoge/#r-understand"
+      ],
+      "download_links": [],
+      "preserve_route": true,
+      "salvage_status": "needs_extraction"
+    },
+    {
       "route": "/essay/",
       "source_html_path": "site/essay/index.html",
       "page_type": "collection-index",
@@ -3982,7 +4073,8 @@
           "absent"
         ],
         "updated_at": [
-          "absent"
+          "html_comment",
+          "markdown_frontmatter"
         ],
         "manuscript_created_at": [
           "absent"
@@ -3996,13 +4088,13 @@
       },
       "metadata_values": {
         "created_at": null,
-        "updated_at": null,
+        "updated_at": "2026-12-12 08:33 JST",
         "manuscript_created_at": null,
         "manuscript_updated_at": null,
         "web_migrated_at": null
       },
       "created_at_known": false,
-      "updated_at_known": false,
+      "updated_at_known": true,
       "manuscript_created_at_known": false,
       "manuscript_updated_at_known": false,
       "web_migrated_at_known": false,
@@ -4015,6 +4107,7 @@
         "/essay/index.html",
         "/notes/index.html",
         "/series/genai-shikumi/",
+        "/essay/alpoge/",
         "/essay/ai-era-authorship/",
         "/essay/ai-only-generation/"
       ],
@@ -4046,7 +4139,8 @@
           "absent"
         ],
         "updated_at": [
-          "absent"
+          "html_comment",
+          "markdown_frontmatter"
         ],
         "manuscript_created_at": [
           "absent"
@@ -4060,13 +4154,13 @@
       },
       "metadata_values": {
         "created_at": null,
-        "updated_at": null,
+        "updated_at": "2026-12-12 08:33 JST",
         "manuscript_created_at": null,
         "manuscript_updated_at": null,
         "web_migrated_at": null
       },
       "created_at_known": false,
-      "updated_at_known": false,
+      "updated_at_known": true,
       "manuscript_created_at_known": false,
       "manuscript_updated_at_known": false,
       "web_migrated_at_known": false,
@@ -4122,6 +4216,7 @@
         "/notes/history-of-generative-ai/",
         "/notes/state-change-lit-review/",
         "/notes/tool-discovery-layer/",
+        "/essay/alpoge/",
         "/essay/ai-era-authorship/",
         "/essay/ai-only-generation/"
       ],
